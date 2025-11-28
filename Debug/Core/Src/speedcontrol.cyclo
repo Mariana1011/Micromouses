@@ -1,0 +1,2 @@
+../Core/Src/speedcontrol.c:10:6:speedcontrol_configure	1
+../Core/Src/speedcontrol.c:18:6:speedcontrol_ajustarPWM	3

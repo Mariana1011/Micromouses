@@ -1,0 +1,5 @@
+../Core/Src/motordc.c:10:7:motordc_getpwm	24	static
+../Core/Src/motordc.c:23:6:motordc_set_motorR	16	static
+../Core/Src/motordc.c:37:6:motordc_set_motorL	16	static
+../Core/Src/motordc.c:51:6:motorR_set	16	static
+../Core/Src/motordc.c:75:6:motorL_set	16	static

@@ -1,0 +1,2 @@
+../Core/Src/movimiento.c:12:6:movimiento_lineal	56	static
+../Core/Src/movimiento.c:95:6:movimiento_angular	32	static

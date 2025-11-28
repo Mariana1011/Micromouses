@@ -1,0 +1,9 @@
+../Core/Src/ir.c:11:6:ir_OffAll	1
+../Core/Src/ir.c:18:6:ir_Off	5
+../Core/Src/ir.c:25:6:ir_OnAll	1
+../Core/Src/ir.c:32:6:ir_On	5
+../Core/Src/ir.c:63:7:interpolar	6
+../Core/Src/ir.c:93:7:interpolacion1	1
+../Core/Src/ir.c:97:7:interpolacion2	1
+../Core/Src/ir.c:101:7:interpolacion3	1
+../Core/Src/ir.c:105:7:interpolacion4	1

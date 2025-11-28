@@ -1,0 +1,4 @@
+../Core/Src/trapezoidal.c:10:7:trapezoidal_GetDistanceAc	32	static
+../Core/Src/trapezoidal.c:15:7:trapezoidal_GetDistanceCte	24	static
+../Core/Src/trapezoidal.c:21:7:trapezoidal_GetAmplitudeAc	32	static
+../Core/Src/trapezoidal.c:27:7:trapezoidal_GetAmplitudeCte	24	static

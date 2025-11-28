@@ -1,0 +1,2 @@
+../Core/Src/odometria.c:10:6:updatePose	48	static
+../Core/Src/odometria.c:39:6:odometria_reset	16	static

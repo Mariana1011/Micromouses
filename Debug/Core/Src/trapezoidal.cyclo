@@ -1,0 +1,4 @@
+../Core/Src/trapezoidal.c:10:7:trapezoidal_GetDistanceAc	1
+../Core/Src/trapezoidal.c:15:7:trapezoidal_GetDistanceCte	1
+../Core/Src/trapezoidal.c:21:7:trapezoidal_GetAmplitudeAc	1
+../Core/Src/trapezoidal.c:27:7:trapezoidal_GetAmplitudeCte	1
